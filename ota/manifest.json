@@ -1,10 +1,10 @@
 {
     "schema": 1,
-    "version": 4,
+    "version": 5,
     "minAppVersion": 1,
-    "bundle": "bundle-4.json",
-    "sha256": "4f3afed1312c3edfe99c0da10298e1cb59c343faf24f692c1e6d28bfae5d549c",
-    "size": 214449,
-    "signature": "QV0RWIOy5N4lQYknmQzpc85hb1NooqePIfGDxp+k1gTfidykDYmr06J33+7p4zuQ2rxpjpvrE2yARQ9A7cVjAQ==",
+    "bundle": "bundle-5.json",
+    "sha256": "1831c6a08f31b1e8672c0c2b13c7ef9ab04e799008ac0889304184131e3448ac",
+    "size": 214470,
+    "signature": "myZEx0dWBTx+qHUxlsiBREHBl8erPsJ9Lw1O+vbCqKzXchqd753oDNd7z5vzakstmUtLMh7w573/gDxG24m/Dw==",
     "keyId": "a1c734de79deb491"
 }
